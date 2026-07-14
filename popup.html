@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CodePulse</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 340px;
+      margin: 0;
+      padding: 16px;
+      color: #f8fbff;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(56, 189, 248, 0.32), transparent 32%),
+        radial-gradient(circle at 100% 0%, rgba(99, 102, 241, 0.3), transparent 30%),
+        linear-gradient(145deg, #020617, #071326);
+    }
+
+    .shell {
+      border-radius: 24px;
+      padding: 18px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.36);
+    }
+
+    .brand {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .logo {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: #020617;
+      font-weight: 1000;
+      box-shadow: 0 14px 30px rgba(56, 189, 248, 0.28);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.04em;
+    }
+
+    .tagline {
+      margin: 2px 0 0;
+      color: #a5f3fc;
+      font-size: 0.72rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    p {
+      color: #b8cbe2;
+      line-height: 1.48;
+      margin: 0 0 14px;
+      font-size: 0.9rem;
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(20, 35, 58, 0.9), rgba(11, 20, 36, 0.92));
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 18px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 10px;
+    }
+
+    .chip {
+      padding: 6px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      color: #dff7ff;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    button {
+      width: 100%;
+      border: 0;
+      border-radius: 16px;
+      padding: 12px 14px;
+      background: linear-gradient(135deg, #38bdf8, #67e8f9);
+      color: #04111f;
+      font-weight: 1000;
+      cursor: pointer;
+      box-shadow: 0 14px 28px rgba(56, 189, 248, 0.24);
+    }
+
+    .small {
+      margin: 12px 0 0;
+      font-size: 0.78rem;
+      color: #9fb3ca;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="brand">
+      <div class="logo">C</div>
+      <div>
+        <h1>CodePulse</h1>
+        <div class="tagline">Coding Wellness AI</div>
+      </div>
+    </div>
+
+    <p>Smart Coding Wellness Assistant for improving students' coding skills through focus, accuracy, and wellbeing tracking.</p>
+
+    <div class="card">
+      <strong>Live dashboard includes</strong>
+      <div class="chips">
+        <span class="chip">Focus Score</span>
+        <span class="chip">Typing Flow</span>
+        <span class="chip">Camera Wellness</span>
+        <span class="chip">History</span>
+      </div>
+    </div>
+
+    <button id="open-side-panel">Open CodePulse Dashboard</button>
+    <p class="small">Privacy-first: actual code text is never stored.</p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
